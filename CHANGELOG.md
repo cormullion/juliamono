@@ -4,6 +4,22 @@
 
 #──────────────────────────────────────────────────────────
 
+## Version 0.064 - forthcoming
+
+### Added
+
+- CV08 shows slab base on isubscript
+
+### Changed
+
+- fixes to <=> in ᴄᴀʟᴛ
+
+### Removed
+
+
+
+#──────────────────────────────────────────────────────────
+
 ## Version 0.063 . 2 released as v0.63.2 (18 July 2026)
 
 ### Changed
